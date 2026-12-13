@@ -5,3 +5,9 @@
 /original-*.webp
 /[0-9a-f]*.webp
 .impeccable/
+
+# next
+/node_modules/
+/.next/
+/out/
+.vercel
